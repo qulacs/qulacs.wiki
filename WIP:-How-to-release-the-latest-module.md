@@ -1,5 +1,6 @@
-Prerequisite
+Prerequisite:
 You need an account for each of `PyPi` and `Test.PyPi`.
+You also need to have rights to upload module for `PyPi` and `Test.PyPi`.
 
 Create a source distribution by:
 ```
