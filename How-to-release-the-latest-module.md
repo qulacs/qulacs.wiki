@@ -3,7 +3,7 @@
 * You also need to have rights to upload module for `PyPI` and `Test.PyPI`
 
 # Pull request from `dev` to `master`
-
+Create pull request from `dev` to `master` and wait till `Travis-CI` build success.
 
 # Create source distribution
 Modify `setup.py` to update the version (i.e. v0.1.0 to v0.1.1)
