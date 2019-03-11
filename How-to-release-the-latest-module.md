@@ -43,8 +43,8 @@ Install `qulacs` by:
 pip install --index-url https://test.pypi.org/simple/ qulacs
 ```
 
-# Upload module to `PyPi`
-Then upload module to `PyPi`:
+# Upload module to `PyPI`
+Then upload module to `PyPI`:
 ```
 twine upload dist/*
 ```
