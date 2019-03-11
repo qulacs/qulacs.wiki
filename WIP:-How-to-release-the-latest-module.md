@@ -33,11 +33,12 @@ Install `gcc` # version 7 or later
 brew install gcc@7
 ```
 
-Install qulacs
+Install `qulacs` by:
 ```
 pip install --index-url https://test.pypi.org/simple/ qulacs
 ```
 
+Then upload module to `PyPi`:
 ```
 twine upload dist/*
 ```
