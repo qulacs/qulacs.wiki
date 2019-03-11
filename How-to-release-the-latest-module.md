@@ -4,6 +4,7 @@
 
 # Pull request from `dev` to `master`
 Create pull request from `dev` to `master` and wait till `Travis-CI` build success.
+See the status, for instance, [here](https://travis-ci.org/qulacs/qulacs/builds/504714594)
 
 # Create source distribution
 Modify `setup.py` to update the version (i.e. v0.1.0 to v0.1.1)
