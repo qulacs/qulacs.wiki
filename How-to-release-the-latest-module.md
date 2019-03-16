@@ -11,7 +11,7 @@ Modify `setup.py` to update the version (i.e. v0.1.0 to v0.1.1)
 
 Then create a source distribution by:
 ```
-$ python setup.py sdist
+$ python setup.py sdist bdist_wheel
 ```
 See [python source distribution]()
 
