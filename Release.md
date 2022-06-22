@@ -4,6 +4,9 @@
 - Merge `dev` branch into `master` branch
   - Example PR: https://github.com/qulacs/qulacs/pull/288
 - Create a version tag on `master` branch
+  - You can do this directly, or use "Release" feature of GitHub: https://github.com/qulacs/qulacs/releases
   - The CI (GitHub Actions) triggered by this tag will upload Python packages to PyPI
   - https://pypi.org/project/Qulacs/
   - https://pypi.org/project/Qulacs-GPU/
+- Write Change Log
+  - https://github.com/qulacs/qulacs/releases
