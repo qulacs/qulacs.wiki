@@ -1,0 +1,9 @@
+- Update version strings (in `dev` branch)
+  - In `setup.py`, `setup_gpu.py`, `setup_singlethread.py`
+  - Example PR: https://github.com/qulacs/qulacs/pull/289
+- Merge `dev` branch into `master` branch
+  - Example PR: https://github.com/qulacs/qulacs/pull/288
+- Create a version tag on `master` branch
+  - The CI (GitHub Actions) triggered by this tag will upload Python packages to PyPI
+  - https://pypi.org/project/Qulacs/
+  - https://pypi.org/project/Qulacs-GPU/
